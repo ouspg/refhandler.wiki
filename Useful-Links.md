@@ -1,5 +1,3 @@
-# Useful links related to the Refhandler project
-
 - [VirusTotal API v3 Overview](https://docs.virustotal.com/reference/overview)
 - [How to build a Docker microservice](https://www.devzero.io/blog/docker-microservices)
 
