@@ -1,12 +1,10 @@
-- [VirusTotal API v3 Overview](https://docs.virustotal.com/reference/overview)
-- [How to build a Docker microservice](https://www.devzero.io/blog/docker-microservices)
-
 ## FastAPI
 
 - [Fullstack template project](https://github.com/fastapi/full-stack-fastapi-template/tree/master)
 - [SQLModel tutorial](https://fastapi.tiangolo.com/tutorial/sql-databases/)
 - [Using UUID in SQLModel](https://sqlmodel.tiangolo.com/advanced/uuid/)
 - [Create SQLModels with a Many-to-Many Link](https://sqlmodel.tiangolo.com/tutorial/many-to-many/create-models-with-link/)
+- [CORS (Cross-Origin Resource Sharing)](https://fastapi.tiangolo.com/tutorial/cors/#use-corsmiddleware)
 - [Best practices for RESTful web API design](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design)
 
 ## Postgres
@@ -19,7 +17,7 @@
 - [Tutorial for SQL relationship types and implementation](https://www.geeksforgeeks.org/sql/relationships-in-sql-one-to-one-one-to-many-many-to-many/)
 
 ## Docker
-
+- [How to build a Docker microservice](https://www.devzero.io/blog/docker-microservices)
 - [Intro to dockerfiles](https://docs.docker.com/build/concepts/dockerfile/)
 - [Using FastAPI in docker containers](https://fastapi.tiangolo.com/deployment/docker/)
 - [Multi-platform builds](https://docs.docker.com/build/building/multi-platform/#build-multi-arch-images-with-buildx)
@@ -30,4 +28,8 @@
 
 - <https://plantuml.com/ie-diagram>
 - <https://plantuml.com/sequence-diagram>
+
+## Cybersecurity
+- [VirusTotal API v3 Overview](https://docs.virustotal.com/reference/overview)
+- [CVE-2025-55197 (exploit against PDF parser)](https://www.cve.org/CVERecord?id=CVE-2025-55197)
 
