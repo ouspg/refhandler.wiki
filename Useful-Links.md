@@ -51,7 +51,7 @@
 ## Cybersecurity
 - [OWASP File Upload Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)
 - [ClamAV docker with REST API github](https://github.com/ajilach/clamav-rest)
-- [ClamAV docker with REST API docker gub](https://hub.docker.com/r/ajilaag/clamav-rest)
+- [ClamAV docker with REST API docker hub](https://hub.docker.com/r/ajilaag/clamav-rest)
 - [VirusTotal API v3 Overview](https://docs.virustotal.com/reference/overview)
 - [Getting file reports from VirusTotal API](https://docs.virustotal.com/reference/file-info)
 - [CVE-2025-55197 (exploit against PDF parser)](https://www.cve.org/CVERecord?id=CVE-2025-55197)
